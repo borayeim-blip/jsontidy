@@ -1,0 +1,1 @@
+{"service":"demo","replicas":2,"enabled":true,"port":8080,"features":["preview","logs"]}
